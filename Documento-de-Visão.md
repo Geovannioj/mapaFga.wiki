@@ -43,20 +43,20 @@
 ### 2.2 Sentença de Posição do Produto
 |         |            |
 | :-------------------- |:-------------| 
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Para |  |
+| Que |  |
+| O aplicativo |  |
+| Que |  |
+| Ao contrário de |  |
+| Nosso produto |  |
 
 ## 3 Descrição dos Envolvidos e dos Usuários
 ### 3.1 Resumo dos Envolvidos
 | Responsabilidade | Descrição | Nomes |
 | :-------------: |:-------------:|:-------------:| 
-|  |  |  |
-|  |  |  |
-|  |  |  |  
+|  |  | Eduardo Vital |
+|  |  | Geovanni Oliveira |
+|  |  | Henrique Lopes |  
 
 ### 3.2 Resumo dos Usuários
 | Nome | Descrição |
