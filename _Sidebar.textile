@@ -1,6 +1,6 @@
 *Documentos*
 * [[Documento de Visão]]
-* [[Plano de Iteração]]
+* [[Cronograma]]
 * [[Especificação Suplementar]]
 * [[Guia de Estilo]]
 * [[Storyboard]]
