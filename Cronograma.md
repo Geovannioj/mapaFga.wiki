@@ -1,7 +1,8 @@
 ### Histórico da Revisão
 | Data       | Versão | Descrição                       | Autor         |
 |:-----------|:-------|:--------------------------------|:--------------|
-| 09/03/2018 | 1.0    | Definiçâo do Cronograma Inicial | Eduardo Vital |
+| 09/03/2018 | 1.0.0  | Definiçâo do Cronograma Inicial | Eduardo Vital |
+| 09/03/2018 | 1.0.1  | Atualizando indíce analítico    | Eduardo Vital |
 
 -------------------------------------------------------------------------
 
@@ -10,7 +11,11 @@
 * [**1. Cronograma Geral**](#1-cronograma-geral)
 * [**2. Cronograma Detalhado**](#2-cronograma-detalhado)
   * [2.1. Etapa 1](#21-etapa-1)
-
+  * [2.2. Etapa 2](#22-etapa-2)
+  * [2.3. Etapa 3](#23-etapa-3)
+  * [2.4. Etapa 4](#24-etapa-4)
+  * [2.5. Etapa 5](#25-etapa-5)
+  
 # Cronograma
 
 ## 1. Cronograma Geral
