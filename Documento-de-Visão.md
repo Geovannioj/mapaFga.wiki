@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
 | 07/03/2018| 1.0 |Criação do documento | Geovanni Oliveira |  
+| 12/03/2018| 1.0 |início do preenchimento do template | Geovanni Oliveira |  
 -------------------------------------------------------------------------------------------------
 
 ### Índice Analítico
@@ -24,66 +25,68 @@
 # Visão
 ## 1 Introdução
 ### 1.1 Finalidade
-
+Conter os fatores mais relevantes que levarão à construção do MapaFGA, um aplicativo de guia para localidades na Faculdade UnB do Gama (FGA). Esse projeto será desenvolvido pelos estudantes da disciplina Tópicos Especiais em Engenharia de Software, ministrada pelo professor André Barros da Universidade de Brasília, campus Gama/DF (FGA). Serão apresentadas no presente documento todas as principais características, finalidades e motivações para o desenvolvimento dessa aplicação, assim como as limitações envolvidas.
 
 ### 1.2 Problema
-  
+Não saber chegar em um local em que é necessário que você esteja é um fator que não deixa pessoas felizes, perder tempo andando por todo lugar procurando o local que é necessário chegar e não encontrar, perguntar para pessoas e as vezes ir para um lugar totalmente errado, ter que continuar perguntando ou se arriscando até encontrar. 
+Não existem ferramentas que ajudem as pessoas a resolver esse problema. Portanto é necessário uma ferramenta que auxilie as pessoas com esse problema.
 
 ### 1.3 Formulação do Problema
 |                 |              |
 | :-------------: |:-------------| 
-| O problema é |  |
-| Afeta |  |
-| Cujo impacto é |  |
-| Uma boa solução seria |  |  
+| O problema é | Não saber a localização de um determinado lugar na Faculdade UnB do Gama  |
+| Afeta | Alunos, funcionários e visitantes |
+| Cujo impacto é | Chegar atrasado no local devido ao tempo gasto com procura, estresse e mau humor |
+| Uma boa solução seria | um aplicativo que auxiliasse as pessoas a chegar no lugar destinado |  
 
 ## 2 Abordagem do Problema
 ### 2.1 Escopo
+O MapaFga será um mapa guia do espaço físico da **FGA**, onde as pessoas que convivem em seu cotidiano nesse local, serão auxiliadas ao tentar encontrar uma determinada localidade, de forma simples e intuitiva, para que os usuários tenham uma boa experiência ao utilizar o aplicativo para facilitar tarefas do dia-a-dia.
+Os usuários poderão procurar uma sala por nome e o aplicativo mostrará sua posição atual em relação à sala desejada.
 
 ### 2.2 Sentença de Posição do Produto
 |         |            |
 | :-------------------- |:-------------| 
-| Para |  |
-| Que |  |
-| O aplicativo |  |
-| Que |  |
-| Ao contrário de |  |
-| Nosso produto |  |
+| Para | pessoas que estão/vão  na Faculdade UnB do gama |
+| Que | precisem encontrar um determinado local |
+| O aplicativo | um mapa  |
+| Que | facilitará o encontro da localidade desejada |
+| Ao contrário de | ter que ficar andando e perguntando para as pessoas |
+| Nosso produto | fornecerá a informação de como chegar no local |
 
 ## 3 Descrição dos Envolvidos e dos Usuários
 ### 3.1 Resumo dos Envolvidos
 | Responsabilidade | Descrição | Nomes |
 | :-------------: |:-------------:|:-------------:| 
-|  |  | Eduardo Vital |
-|  |  | Geovanni Oliveira |
-|  |  | Henrique Lopes |  
+| Desenvolvedor(es) | Desenvolver e testar o sistema proposto de acordo com o escopo apresentado e os requisitos levantados | Eduardo Vital, Geovanni Oliveira e Henrique Lopes |
+| Avaliador | Avaliar a solução proposta para o trabalho da disciplina de Tópicos Especiais em Engenharia de software do Curso de Engenharia de Software da Universidade de Brasília | André Barros |
+|  |  |  |  
 
 ### 3.2 Resumo dos Usuários
 | Nome | Descrição |
 | :------------- |:-------------|
-|  |  |  
-|  |  |  
-|  |  |
+| Estudante | pessoa que convive com freqüência na faculdade, migrando de sala dependendo da seqüência da aula |  
+| Funcionário | pessoa que trabalha na faculdade e que está diariamente lá para cumprir seu trabalho |  
+| Visitante | eventualmente frequenta a faculdade |
 |  |  |  
 |  |  |
 
 ### 3.3 Principais necessidades dos usuários
-  
+  A principal necessidade do usuário é saber a localização de onde ele necessita ir e como chegar nesse determinado local, o que é necessário fazer, quanto ele precisa deslocar-se e quanto tempo levará para ir até lá.
 
 ### 3.4 Alternativas e Concorrência
 | Nome | Descrição | Site |
 | :-------------: |:-------------:|:-------------:| 
-|  |  |  |  
-|  |  |  |  
+| não há | não há | não há |   
 |  |  |  |  
 
 ## 4 Perspectivas do Produto
 ### 4.1 Descrição da Solução
-
+O sistema deverá conter um sistema de busca pelo nome da sala e devolver a posição onde o usuário se encontra e onde é a localização desejada, dessa forma é necessário um mapa com o caminho necessário, assemelhando-se à um GPS
 
 ### 4.2 Principais Capacidades
 | Capacidade | Descrição |  
 | :------------- |:-------------|  
-|  |  |  
+| Auxiliar a encontrar um local na faculdade | O sistema será pensado para que o usuário tenha uma experiência boa ao encontrar uma localização desejada |  
 |  |  |  
 |  |  |  
