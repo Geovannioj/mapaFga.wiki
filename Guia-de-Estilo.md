@@ -2,8 +2,9 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
 | 08/03/2018| 1.0.0 | Criação do documento | Geovanni Oliveira |
-| 28/03/2018| 1.1.0 | Adicionar tipografia | Eduardo Vital |
-| 28/03/2018| 1.2.0 | Adicionar cores | Eduardo Vital |
+| 28/03/2018| 1.1.0 | Especificação da Tipografia | Eduardo Vital |
+| 28/03/2018| 1.2.0 | Especificação das cores | Eduardo Vital |
+| 28/03/2018| 1.3.0 | Especificação dos ícones e disposição espacial | Eduardo Vital |
 -------------------------------------------------------------------------------------------------
 
 ### Índice Analítico
@@ -50,6 +51,8 @@ O _MapaFGA_ é um software _mobile_, desta forma, para que o usuário possa util
 ## 3 Elementos de interface
 ### 3.1 Disposição espacial e _grid_
 
+A interface contém três elementos principais: cabeçalho(header), área de conteúdo e _tabbar_. O cabeçalho sempre aparece no extremo superior e tem prioridade sobre os outros elementos, a área de conteúdo é disposta na parte central da tela, por fim, o _tabbar_ está concatenado à área de conteúdo e nem sempre é visível. A interface ainda conta com dois elementos secundários que tem prioridade sobre os outros elementos. O cabeçalho pode assumir o papel de apenas descrever a área de conteúdo, provendo um título, como pode servir para acessar funcionalidades extras de controle do app.
+
 ### 3.2 Tipografia
 
 A tipografia utilizada será a família de fontes San Francisco, seguindo as regras abaixo:
@@ -69,6 +72,19 @@ A tipografia utilizada será a família de fontes San Francisco, seguindo as reg
 |Legenda 2	| Regular	| 11	| 13 |
 
 ### 3.3 Símbolos não tipográficos
+
+Os seguintes ícones serão utilizados na aplicação:
+
+|Ícone|Nome|Significado|
+|:----|:---|:----------|
+|<center>![](https://developer.apple.com/ios/human-interface-guidelines/images/icons/navigation_bar_toobar_icons/Navigation_Action.png)</center>| Compartilhar | Usado para ações de compartilhamento de conteúdo com aplicativos externos, e funcionalidades de copiar e pesquisar conteúdo |
+|<center>![](https://developer.apple.com/ios/human-interface-guidelines/images/icons/navigation_bar_toobar_icons/Navigation_Add.png)</center>| Adicionar | Ícone destinado a criação de recurso |
+|<center>Cancelar</center>| Cancelar |Saí do modo de edição sem salvar alterações|
+|<center>Concluir</center>| Concluir |Concluí edição e salva alterações|
+|<center>Editar</center>| Editar | Entra no mode edição de recurso usando a tela atual |
+|<center>![](https://developer.apple.com/ios/human-interface-guidelines/images/icons/navigation_bar_toobar_icons/Navigation_Compose.png)</center>| Compor | Usado para abertura de nova tela específica para a edição ou criação de recurso |
+<center>![](https://developer.apple.com/ios/human-interface-guidelines/images/icons/navigation_bar_toobar_icons/Navigation_Trash.png)</center>| Deletar | Deleta recurso selecionado |
+|<center>![](https://developer.apple.com/ios/human-interface-guidelines/images/icons/navigation_bar_toobar_icons/Navigation_Search.png)</center>| Pesquisar | Exibe campo de pesquisa de recurso |
 
 ### 3.4 Cores
 
