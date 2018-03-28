@@ -2,6 +2,7 @@
 * [[Documento de Visão]]
 * [[Cronograma]]
 * [[Especificação Suplementar]]
+* [[Perfil do Usuário]]
 * [[Guia de Estilo]]
 * [[Metas de Usabilidade]]
 * [[Storyboard]]
