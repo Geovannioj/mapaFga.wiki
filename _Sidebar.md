@@ -3,6 +3,7 @@
 * [[Cronograma]]
 * [[Especificação Suplementar]]
 * [[Guia de Estilo]]
+* [[Metas de Usabilidade]]
 * [[Storyboard]]
 
 ----
