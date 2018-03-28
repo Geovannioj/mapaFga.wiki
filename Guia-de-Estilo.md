@@ -1,7 +1,8 @@
 ### Histórico da Revisão
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
-| 08/03/2018| 1.0 |Criação do documento | Geovanni Oliveira |
+| 08/03/2018| 1.0.0 |Criação do documento | Geovanni Oliveira |
+| 28/03/2018| 1.1.0 |Adicionar tipografia | Eduardo Vital |
 -------------------------------------------------------------------------------------------------
 
 ### Índice Analítico
@@ -50,6 +51,21 @@ O _MapaFGA_ é um software _mobile_, desta forma, para que o usuário possa util
 
 ### 3.2 Tipografia
 
+A tipografia utilizada será a família de fontes San Francisco, seguindo as regras abaixo:
+
+| Estilo       | Peso | Tamanho (Pontos) | Direção (Pontos) |
+|:-----------|:-------|:--------------------------------|:--------------|
+|Título Grande	| Regular	| 34	| 41 |
+|Título 1	| Regular	| 28	| 34 |
+|Título 2	| Regular	| 22	| 28 |
+|Título 3	| Regular	| 20	| 25 |
+|Manchete	| Semi-Bold	| 17	| 22 |
+|Corpo	| Regular	| 17	| 22 |
+|Mensagem de aviso	| Regular	| 16	| 21 |
+|Sub-cabeçalho	| Regular	| 15	| 20 |
+|Nota de rodapé	| Regular	| 13	| 18 |
+|Legenda 1	| Regular	| 12	| 1 |
+|Legenda 2	| Regular	| 11	| 13 |
 
 ### 3.3 Símbolos não tipográficos
 
