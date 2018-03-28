@@ -3,7 +3,8 @@
 |---|---|---|---|
 | 07/03/2018| 0.1 |Criação do documento | Geovanni Oliveira |  
 | 12/03/2018| 0.2 |início do preenchimento do template | Geovanni Oliveira |  
-| 27/03/2018| 0.3 |adição dos tópicos de: , Atividades e comportamentos do usuário, Características da plataforma,Princípios gerais do projeto | Geovanni Oliveira, Eduardo Vital e Henrique Lopes |  
+| 27/03/2018| 0.3 |adição dos tópicos de: , Atividades e comportamentos do usuário, Características da plataforma,Princípios gerais do projeto | Eduardo Vital, Geovanni Oliveira e Henrique Lopes |  
+| 27/03/2018| 0.4 |adição das tarefas dos usuários  | Eduardo Vital ,Geovanni Oliveira, Henrique Lopes |  
 -------------------------------------------------------------------------------------------------
 
 ### Índice Analítico
@@ -85,6 +86,54 @@ Atualmente o público alvo  da aplicação são aqueles que não conhecem as sal
 | :-------------: |:-------------:|:-------------:| 
 | não há | não há | não há |   
 |  |  |  |  
+
+### 3.6 Análise de tarefas
+
+**Papel**
+Calouro.  
+
+**Deixa**  
+Precisa ir para a aula de Cálculo 1  
+
+**Passos**  
+
+1. Entra no prédio principal da faculdade
+2. Procura a sua grade horária de aulas onde visualiza a sala de sua próxima aula
+3. Procura um funcionário da faculdade mais próximo
+4. Pergunta onde está localizada a sala que deseja ir
+5. O funcionário explica a localização da escadaria e a direção em que deve ir para chegar até a sala
+6. O aluno encontra a sala
+
+**Papel**.  
+Professor.  
+
+**Deixa**  
+Precisa ir para a sala em que irá lecionar a matéria de Fundamentos de Redes  
+
+**Passos**
+
+1. Entra no prédio principal da faculdade
+2. Procura a sua grade horária de aulas onde visualiza a sala de sua próxima aula
+3. Procura um funcionário da faculdade mais próximo
+4. Pergunta onde está localizada a sala que deseja ir
+5. O funcionário explica a localização da escadaria e a direção em que deve ir para chegar até a sala
+6. O aluno encontra a sala
+
+
+**Papel**
+ Veterano  
+
+**Deixa**  
+Precisa ir para o laboratório LDS ter aula de Tópicos Especiais em Engenharia de Software  
+
+**Passos**
+
+1. Entra no prédio UED
+2. Procura a sua grade horária de aulas onde visualiza a sala de sua próxima aula
+3. Procura um funcionário da faculdade na entrada do prédio
+4. Pergunta onde está localizada a sala que deseja ir
+5. O funcionário explica a localização do laboratório em que a aula será ministrada
+6. O aluno encontra o laboratório
 
 ## 4 Perspectivas do Produto
 ### 4.1 Descrição da Solução
