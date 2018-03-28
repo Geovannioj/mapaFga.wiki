@@ -1,4 +1,4 @@
-*Documentos*
+**Documentos**
 * [[Documento de Visão]]
 * [[Cronograma]]
 * [[Especificação Suplementar]]
@@ -8,32 +8,15 @@
 * [[Storyboard]]
 
 ----
-**Etapas**  
-  * **Etapa 1**
-    * [doc 1]()
-    * [doc 2]()
-    * [doc 3]()
-    * [doc 4]()
-
- * **Etapa 2**
-    * [doc 1]()
-    * [doc 2]()
-    * [doc 3]()
-    * [doc 4]()
-
-  * **Etapa 3**
-    * [doc 1]()
-    * [doc 2]()
-    * [doc 3]()
-    * [doc 4]()
-
- * **Etapa 4**
-    * [doc 1]()
-    * [doc 2]()
-    * [doc 3]()
-    * [doc 4]()
-  * **Etapa 5**
-    * [doc 1]()
-    * [doc 2]()
-    * [doc 3]()
-    * [doc 4]()
+**Etapas**
+* **Etapa 1** (28/03)
+  * [[Cronograma]]
+  * [[Documento de Visão]]
+  * [[Especificação Suplementar]]
+  * [[Metas de Usabilidade]]
+  * [[Perfil do Usuário]]
+  * [[Guia de Estilo]]
+* **Etapa 2** (25/04)
+* **Etapa 3** (16/05)
+* **Etapa 4** (30/05)
+* **Etapa 5** (27/06)
