@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
 | 08/03/2018| 0.1 | Criação do documento | Geovanni Oliveira |
+| 27/03/2018| 0.2 | preenchimento dos tópicos de Usabilidade,Confiabilidade, Desempenho,Suportabilidade, e Segurança | Eduardo Vital e Geovanni Oliveira |
 ----------------------------------------------------------------------------------------------------
 
 ### Índice Analítico
@@ -38,26 +39,31 @@ Os requisitos funcionais e não funcionais fundamentais para que o projeto seja 
   * RF03 - .
 
 ## 3 Usabilidade
-  * RU01 - ;
-  * RU02 - ;
-  * RU03 - ;
-  * RU04 - .
+* O usuário deve conseguir encontrar o local desejado em no máximo 10 segundos
+* O usuário deve conseguir realizar a tarefa de localizar a sala que deseja de forma intuitiva (sem a necessidade de instruções externas ao aplicativo)
+* O aplicativo deve seguir padrões de Human Interface Guidelines da Apple
 
 ## 4 Confiabilidade
-  * RC01 - ;
-  * RC02 - ;
-  * RC03 - ;
-  * RC04 - .
+  * O aplicativo deve ter um índice de falhas de 1 a cada 100 utilizações
 
 ## 5 Desempenho
-  * RD01 - ;
-  * RD02 - ;
-  * RD03 - ;
-  * RD04 - .
+* O aplicativo deve responder ao clique do usuário em no máximo 0.5 segundo
+* O app deve ter consumo médio de memória igual ou inferior a 150 MB com pico máximos de 200 MB
+* O app deve ter consumo médio de CPU igual ou inferior a 35% com pico máximo de 50%
+
 
 ## 6 Suportabilidade
-  *  O sistema deve suportar multiplos usuários trabalhando com ele.
+*  Estar disponĩvel na plataforma iOS 11
+*  Funcionar sem a necessidade de conexão com a internet
+*  Permitir o uso do aplicativo mesmo quando não houver permissão para uso do GPS
+
 
 ## 7 Restrições de Design
   * ;
   * O sistema deve estar disponível para a plataforma iOS.
+
+## 8 Segurança
+* O aplicativo só pode utilizar informações diretamente providas pelo usuário
+* O aplicativo só poderá utilizar informações providas pelo usuário dentro do contexto de uso do aplicativo
+* O aplicativo não pode transmitir informações providas pelo usuário via redes de internet
+* O aplicativo deve armazenar informações providas pelo usuário apenas localmente
