@@ -1,8 +1,9 @@
 ### Histórico da Revisão
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
-| 08/03/2018| 1.0.0 |Criação do documento | Geovanni Oliveira |
-| 28/03/2018| 1.1.0 |Adicionar tipografia | Eduardo Vital |
+| 08/03/2018| 1.0.0 | Criação do documento | Geovanni Oliveira |
+| 28/03/2018| 1.1.0 | Adicionar tipografia | Eduardo Vital |
+| 28/03/2018| 1.2.0 | Adicionar cores | Eduardo Vital |
 -------------------------------------------------------------------------------------------------
 
 ### Índice Analítico
@@ -71,6 +72,21 @@ A tipografia utilizada será a família de fontes San Francisco, seguindo as reg
 
 ### 3.4 Cores
 
+As cores utilizadas no aplicativo devem estar de acordo com o [Manual de Identidade Visual da UnB](http://www.marca.unb.br/manual.php) seguindo as seguintes especificações:
+
+| Elemento       | Cor | Código RGB | Cor (Hex) |
+|:-----------|:-------|:--------------------------------|:--|
+| Plano de fundo | Cor Preto 5% | R 246 G 246 B 246 | ![#f6f6f6](https://placehold.it/15/f6f6f6/000000?text=+) `#f6f6f6` |
+| Texto principal | Preto | R 29 G 29 B 29 | ![#1d1d1d](https://placehold.it/15/1d1d1d/000000?text=+) `#1d1d1d` |
+| Texto secundário | Preto 75% | R 93 G 93 B 93 | ![#5d5d5d](https://placehold.it/15/5d5d5d/000000?text=+) `#5d5d5d` |
+| Links | Azul Médio | R 0 G 104 B 180 | ![#0068b4](https://placehold.it/15/0068b4/000000?text=+) `#0068b4` |
+| Butões ativos | Azul Médio | R 0 G 104 B 180 | ![#0068b4](https://placehold.it/15/0068b4/000000?text=+) `#0068b4` |
+| Butões inativos | Preto 50% | R 152 G 152 B 152 | ![#989898](https://placehold.it/15/989898/000000?text=+) `#989898` |
+| Elementos destacados | Verde UnB | R 0 G 130 B 46 | ![#00822e](https://placehold.it/15/00822e/000000?text=+) `#00822e` |
+| Plano de fundo da Tabbar | Preto 25% | R 208 G 208 B 208 | ![#d0d0d0](https://placehold.it/15/d0d0d0/000000?text=+) `#d0d0d0` |
+| Texto de fundo da Tabbar | Preto 75% | R 93 G 93 B 93 | ![#5d5d5d](https://placehold.it/15/5d5d5d/000000?text=+) `#5d5d5d` |
+| Icone selecionado da Tabbar | Azul violeta | R 46 G 29 B 134 | ![#2e1d86](https://placehold.it/15/2e1d86/000000?text=+) `#2e1d86` |
+| Icone não selecionado da Tabbar | Preto 50% | R 152 G 152 B 152 | ![#989898](https://placehold.it/15/989898/000000?text=+) `#989898` |
 
 ## 4 Elementos de interação
 ### 4.1 Estilos de interação
