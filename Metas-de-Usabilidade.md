@@ -37,3 +37,6 @@ Para superar o desafio do aprendizado do aplicativo uma solução é a utilizaç
 
 * Memorização
 Meta muito importante para sistemas que são utilizados eventualmente, como é o caso do MapaFGA, pois ao voltarem para o aplicativo, os usuários devem lembrar de como utiliza-lo. Para isso é necessário descobrir como os usuários vem o sistema, e para isso é necessário realizar testes de usabilidade para que a interface do sistema fique o mais claro possível para realizar interações que sejam intuitivas.
+
+### Referência
+NIELSEN, Jacob . Designing Web Usability: The Practice of Simplicity. Peachpit Press, 1a. edição, 1999.
