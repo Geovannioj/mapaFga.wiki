@@ -1,8 +1,9 @@
 ### Histórico da Revisão
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
-| 07/03/2018| 1.0 |Criação do documento | Geovanni Oliveira |  
-| 12/03/2018| 1.0 |início do preenchimento do template | Geovanni Oliveira |  
+| 07/03/2018| 0.1 |Criação do documento | Geovanni Oliveira |  
+| 12/03/2018| 0.2 |início do preenchimento do template | Geovanni Oliveira |  
+| 27/03/2018| 0.3 |adição dos tópicos de: , Atividades e comportamentos do usuário, Características da plataforma,Princípios gerais do projeto | Geovanni Oliveira, Eduardo Vital e Henrique Lopes |  
 -------------------------------------------------------------------------------------------------
 
 ### Índice Analítico
@@ -74,7 +75,12 @@ Os usuários poderão procurar uma sala por nome e o aplicativo mostrará sua po
 ### 3.3 Principais necessidades dos usuários
   A principal necessidade do usuário é saber a localização de onde ele necessita ir e como chegar nesse determinado local, o que é necessário fazer, quanto ele precisa deslocar-se e quanto tempo levará para ir até lá.
 
-### 3.4 Alternativas e Concorrência
+### 3.4 Atividades e comportamentos do usuário
+
+Atualmente o público alvo  da aplicação são aqueles que não conhecem as salas e outros locais  da universidade de forma completa. Eles obtêm informações sobre salas perguntando para outras pessoas que já conhecem a estrutura física da faculdade, como estudantes veteranos ou funcionários. Esse processo pode ser demorado, já que pode ser necessário abordar várias pessoas até que se saiba a localização de uma determinada sala, e também pela necessidade de repetir esse processo cada vez que uma sala desconhecida precisa ser localizada. Isso pode gerar atrasos em compromissos pontuais na faculdade.  
+
+
+### 3.5 Alternativas e Concorrência
 | Nome | Descrição | Site |
 | :-------------: |:-------------:|:-------------:| 
 | não há | não há | não há |   
@@ -90,3 +96,10 @@ O sistema deverá conter um sistema de busca pelo nome da sala e devolver a posi
 | Auxiliar a encontrar um local na faculdade | O sistema será pensado para que o usuário tenha uma experiência boa ao encontrar uma localização desejada |  
 |  |  |  
 |  |  |  
+
+### 4.2 Características da plataforma
+	A plataforma consiste em um aplicativo móvel para iOS que possui um mapa interativo dos prédios da FGA e que guia pessoas que precisam encontrar um local desconhecido na Faculdade Unb do Gama (FGA). Cada sala de ambos os prédios podem ser acessados um clique, e as informações da sala serão disponibilizadas de acordo com seu semestre atual, horário acessado e localização. 
+Não é necessário login do sistema para acesso a todas as funcionalidades disponíveis, e também não é necessário internet para o aplicativo fornecer os dados.
+
+### 4.3 Princípios gerais do projeto
+Prover um mapa interativo da Faculdade UnB do Gama que ajude frequentadores e visitantes a localizarem dependências desconhecidas da faculdade. Consultas à literaturas serão feitas, para aplicar o processo de Engenharia de Usabilidade  de Mayhew dentro do projeto MapaFga.
