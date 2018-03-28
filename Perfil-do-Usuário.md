@@ -14,13 +14,25 @@ Para definição melhor dos 3 tipos de usuário encontrados aqui, desenvolvemos 
 
 ### Calouros
 
+<b><p align="center"> 
+![](https://i.imgur.com/pCEsq0h.png)
+</p></br>
+
 Maria Clara, 18 anos, está bastante ansiosa pelo começo do seu primeiro semestre, mas ela não tem noção de como será sua primeira experiência, muito menos de como se locomover pela faculdade
 
 ### Veteranos
 
-Maria Clara, 18 anos, está bastante ansiosa pelo começo do seu primeiro semestre, mas ela não tem noção de como será sua primeira experiência, muito menos de como se locomover pela faculdade
+<b><p align="center"> 
+![](https://i.imgur.com/L2FE7Yw.png)
+</p></br>
+
+Henrique, 20 anos, está ficando maduro no curso em que escolheu, e começou a ter ofertas de estágios no Lappis, além de aulas em salas novas que ele nunca teve, como os containers que são construídos com frequências, e laboratórios no prédio do UED.
 
 ### Outros
+<b><p align="center"> 
+![](https://i.imgur.com/8s2cljg.png)
+</p></br>
+
 Fernando é um servidor público que se dedica diariamente em contribuir para o avanço tecnológico de seu país, promovendo hackathons e palestras sobre apps cívicos e seus impactos na comunidade. Fernando recebeu convite pelos professores da UnB, e irá ministrar palestrar no MOCAP.
 
 ## Atividades e comportamentos do usuário
