@@ -1,8 +1,9 @@
 ### Histórico da Revisão
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
-| 08/03/2018| 0.1 | Criação do documento | Geovanni Oliveira |
-| 27/03/2018| 0.2 | preenchimento dos tópicos de Usabilidade,Confiabilidade, Desempenho,Suportabilidade, e Segurança | Eduardo Vital e Geovanni Oliveira |
+| 08/03/2018| 0.1.0 | Criação do documento | Geovanni Oliveira |
+| 27/03/2018| 0.2.0 | preenchimento dos tópicos de Usabilidade,Confiabilidade, Desempenho,Suportabilidade, e Segurança | Eduardo Vital e Geovanni Oliveira |
+| 28/03/2018| 0.2.1 | Pequenas correções | Eduardo Vital |
 ----------------------------------------------------------------------------------------------------
 
 ### Índice Analítico
@@ -41,7 +42,7 @@ Os requisitos funcionais e não funcionais fundamentais para que o projeto seja 
 ## 3 Usabilidade
 * O usuário deve conseguir encontrar o local desejado em no máximo 10 segundos
 * O usuário deve conseguir realizar a tarefa de localizar a sala que deseja de forma intuitiva (sem a necessidade de instruções externas ao aplicativo)
-* O aplicativo deve seguir padrões de Human Interface Guidelines da Apple
+* O aplicativo deve seguir padrões de [Human Interface Guidelines da Apple](https://developer.apple.com/ios/human-interface-guidelines/overview/themes/)
 
 ## 4 Confiabilidade
   * O aplicativo deve ter um índice de falhas de 1 a cada 100 utilizações
@@ -59,7 +60,6 @@ Os requisitos funcionais e não funcionais fundamentais para que o projeto seja 
 
 
 ## 7 Restrições de Design
-  * ;
   * O sistema deve estar disponível para a plataforma iOS.
 
 ## 8 Segurança
