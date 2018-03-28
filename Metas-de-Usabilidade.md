@@ -2,7 +2,8 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
 | 27/03/2018| 0.1 |Criação do documento | Geovanni Oliveira |  
-| 27/03/2018| 0.2 |Preenchimento dos tópicos do template | Geovanni Oliveira |  
+| 27/03/2018| 0.2 |Preenchimento dos tópicos do template | Geovanni Oliveira eHenrique Lopes |  
+| 28/03/2018| 0.3 |Evolução das metas | Henrique Lopes |  
 -------------------------------------------------------------------------------------------------
 
 ### Introdução
@@ -20,16 +21,17 @@ se sim ele é eficaz, isso é o que se espera do software MapaFGA.
 
 * Eficiência
 O sistema deve auxiliar o usuário na realização da tarefa, de forma que ela seja cumprida de forma rápida e clara, de baixa complexidade.  
-Pode-se relacionar eficiência com a velocidade com que o objetivo do aplicativo é atingido, para o MapaFGA é o tempo em que o usuário pesquisa a localização de uma sala e a resposta é mostrada na tela para ele.
+Pode-se relacionar eficiência com a velocidade com que o objetivo do aplicativo é atingido, para o MapaFGA é o tempo em que o usuário pesquisa a localização de uma sala e a resposta é mostrada na tela para ele. Esse tempo de atingir o objetivo do usuário deverá ser significativamente menor do que o que acontece sem o projeto proposto.
 
 * Segurança
 Está relacionada à proteção do usuário contra condições perigosas e situações indesejáveis. A segurança serve  por exemplo para prevenir erros (clique em botões errados) e para reduzir riscos (proximidades de botões perigosos como salvar e apagar)
 
-Para o aplicativo MapaFGA será certificado de que botões de cancelar não fique perto de botões de confirmar busca de local de sala, para que não aconteça que botões sejam pressionados de maneira indesejada.
+Para o aplicativo MapaFGA será certificado de que botões de cancelar não fique perto de botões de confirmar busca de local de sala, para que não aconteça que botões sejam pressionados de maneira indesejada. De forma paralela, cliques importantes do sistema devem ser perguntados a certeza da ação do usuário para oferecer controle total.
+
 
 * Utilidade
 O sistema deve fornecer ao usuário um conjunto apropriado de funções, que são esperadas pelos usuários para aquele tipo de tarefa.  
-Para o MapaFGA por ser um aplicativo de pesquisa de localidades da Faculdade UnB do Gama, a funcionalidade de filtro ajudaria a vida do público alvo do aplicativo.  
+Para o MapaFGA por ser um aplicativo de pesquisa de localidades da Faculdade UnB do Gama, a funcionalidade de filtro ajudaria a vida do público alvo do aplicativo. A navegação simplificada também aumenta sua utilidade em suas ações 
 
 * Aprendizado
 É a capacidade de aprendizado do sistema pelos usuários, ela determina se vai ser fácil aprender a usar o sistema, e para isso é necessário levar em consideração que o sistema será utilizado eventualmente. 
