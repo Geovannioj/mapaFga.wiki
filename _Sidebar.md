@@ -18,6 +18,7 @@
   * [[Guia de Estilo]]
 * **Etapa 2** (25/04)
   * [[Planejamento Avaliação do Protótipo]]
+  * [[Casos de uso]]
 * **Etapa 3** (16/05)
 * **Etapa 4** (30/05)
 * **Etapa 5** (27/06)
