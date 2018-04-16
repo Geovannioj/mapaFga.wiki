@@ -2,7 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
 | 11/04/2018| 0.1 |Finalização do documento com preenchimento dos tópicos planejados | Geovanni Oliveira |  
-| 16/04/2018| 0.1 |passado do documento de planejamento do Google Drive para a Wiki | Geovanni Oliveira |  
+| 16/04/2018| 0.2 |passado do documento de planejamento do Google Drive para a Wiki | Geovanni Oliveira |  
 -------------------------------------------------------------------------------------------------
 ### MapaFGA
 
