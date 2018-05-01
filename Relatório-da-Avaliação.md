@@ -3,7 +3,8 @@
 |---|---|---|---|
 | 01/04/2018| 0.1 |Criação do documento | Geovanni Oliveira |  
 | 01/04/2018| 0.2 |Preenchimento da avaliação do primeiro protótipo | Geovanni Oliveira |  
-| 01/04/2018| 0.3 |Preenchimento das respostas das perguntas planejadas para a  avaliação do primeiro protótipo | Geovanni Oliveira |  
+| 01/04/2018| 0.3 |Preenchimento das respostas das perguntas planejadas para a  o primeiro objetivo de avaliação do primeiro protótipo | Geovanni Oliveira |  
+| 01/04/2018| 0.4 |Preenchimento das respostas das perguntas planejadas para a  avaliação do primeiro protótipo para os outros objetivos da avaliações  | Geovanni Oliveira |  
 
 ### Modelo Conceitual 1
 #### Tarefas
@@ -36,6 +37,7 @@ O usuário fez a primeira tarefa de forma clara e sem apresentar dúvidas, e vol
 
 Ela não foi bem clara com as tarefas que eram necessárias, na primeira não houve apresentação de dúvidas, voltou para a tela principal sem dificuldades e na busca do auditório foi bem eficaz ao clicar na lupa e em seguida no nome do auditório.
 
+### Apropriação de tecnologia pelos usuários, incluindo o sistema computacional a ser Avaliado mas não se limitando a ele
 #### Perguntas do Planejamento da Avaliação
 
 **De que maneira os usuários utilizam o sistema? Em que difere do planejado?**
@@ -60,6 +62,44 @@ A possiblidade de clicar no prédio e abrir a planta dele para saber as salas qu
 Sim, saber em qual prédio e a localização desejada de uma sala facilita bastante quando não se sabe nem em qual prédio fica a sala.
 
 
-O que é possível modificar no sistema interativo para adequá-lo melhor ao ambiente de trabalho?
+**O que é possível modificar no sistema interativo para adequá-lo melhor ao ambiente de trabalho?**
 
 A possiblidade de trocar de tela dando um "slide" na tela para esquerda ou para a direita e a possiblidade de clicar no prédio para acessar suas salas.
+
+#### Conformidade com um padrão
+
+**O sistema está de acordo com os padrões HIG?**
+Em grande parte sim, somente a tab bar não está com os nomes embaixo dos ícones  
+
+**A interface segue o padrão do sistema operacional iOS?**
+Sim, os usuários demonstraram com propriedade nos testes do modelo conceitual
+
+**Os termos na interface seguem convenções estabelecidas no domínio?**
+Sim, os usuários não tiveram dificuldades em relação a isso.
+
+### Problemas na interação e na interface
+
+**O usuário consegue operar o sistema?**  
+Sim, com facilidade.  
+
+**Ele atinge seu objetivo? Com quanta eficiência? Em quanto tempo? Após cometer quantos erros?**  
+Sim, com uma grande eficiência, após poucos segundos os usuários conseguiram realizar a tarefa demandada, e somente um usuário cometeu um erro.  
+
+**Que parte da interface e da interação o deixa insatisfeito?**  
+A parte de não poder clicar em um prédio e abrir sua planta deixou um usuário insatisfeito.  
+
+**Que parte da interface o desmotiva a explorar novas funcionalidades?**  
+Com os testes realizados não foi verificado partes desmotivadoras no aplicativo.   
+ 
+**Ele entende o que significa e para que serve cada elemento de interface? Ele vai entender o que deve fazer em seguida?**  
+Sim, os usuários demonstraram domínio ao utilizar o protótipo    
+
+**Que problemas de IHC dificultam ou impedem o usuário de alcançar seus objetivos?**.  
+Nenhum problema desse nível foi encontrado  
+ 
+**Onde esses problemas se manifestam? Com que frequência tendem a ocorrer? Qual é a gravidade desses problemas?**  
+O único erro feito foi ao procurar um local, um usuário tentou abrir a planta do prédio ao invés de acessar a lupa na tab bar, é um problema não muito grave.  
+   
+**Quais barreiras o usuário encontra para atingir seus objetivos? Ele tem acesso a todas as informações oferecidas pelo sistema?**    
+Os usuários não encontraram barreiras, eles tiveram acesso à todas informações oferecidas dentro do escopo das tarefas demandadas.    
+
