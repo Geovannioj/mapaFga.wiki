@@ -3,6 +3,7 @@
 |---|---|---|---|
 | 01/04/2018| 0.1 |Criação do documento | Geovanni Oliveira |  
 | 01/04/2018| 0.2 |Preenchimento da avaliação do primeiro protótipo | Geovanni Oliveira |  
+| 01/04/2018| 0.3 |Preenchimento das respostas das perguntas planejadas para a  avaliação do primeiro protótipo | Geovanni Oliveira |  
 
 ### Modelo Conceitual 1
 #### Tarefas
@@ -34,3 +35,31 @@ O usuário fez a primeira tarefa de forma clara e sem apresentar dúvidas, e vol
 
 
 Ela não foi bem clara com as tarefas que eram necessárias, na primeira não houve apresentação de dúvidas, voltou para a tela principal sem dificuldades e na busca do auditório foi bem eficaz ao clicar na lupa e em seguida no nome do auditório.
+
+#### Perguntas do Planejamento da Avaliação
+
+De que maneira os usuários utilizam o sistema? Em que difere do planejado?
+Em geral a utilização do sistema é feita de maneira como foi planejada, com somente duas exceções, a primeira é que um dos usuários informou que se o protótipo não fosse no papel, ele tentaria dar um slide na tela para voltar para página anterior, e a segunda é que um dos usuários como já sabia onde se localizava o local onde foi pedido para ele procurar, na tela inicial ele clicou em cima do prédio, ao invés de procurar através da tela de procura.
+
+Como o sistema interativo afeta o modo de as pessoas se comunicarem e relacionarem?
+O que o sistema afeta é que não precisa somente perguntar para pessoas os locais, os usuários podem pesquisar e o aplicativo mostra aonde se localiza o local desejado.
+
+O quanto os usuários consideram o apoio computacional adequado para auxiliá-los na realização de suas atividades?
+Em geral os usuários apresentaram boa aceitação ao protótipo quando foram testa - lo, aparentando ajudar uma atividade diária.
+
+Quais são os pontos fortes e fracos do sistema, na opinião dos usuários?
+Em geral o que foi apresentado foi muito bom e aceitado sem dificuldades pelos usuários, e talvez a parte de clicar no mapa e abrir a planta do prédio seja bom na visão de alguns dos usuários.
+
+Quais objetivos dos usuários podem ser alcançados através do sistema? E quais não podem?
+Saber onde se encontra locais pode ser alcançado facilmente, e é esse o que o sistema móvel se propõe a fazer.
+
+Quais necessidades e desejos foram ou não atendidos?
+A possiblidade de clicar no prédio e abrir a planta dele para saber as salas que lá se encontram
+
+A tecnologia disponível pode oferecer maneiras mais interessantes ou eficientes de os usuários atingirem seus objetivos?
+Sim, saber em qual prédio e a localização desejada de uma sala facilita bastante quando não se sabe nem em qual prédio fica a sala.
+
+
+O que é possível modificar no sistema interativo para adequá-lo melhor ao ambiente de trabalho?
+
+A possiblidade de trocar de tela dando um "slide" na tela para esquerda ou para a direita e a possiblidade de clicar no prédio para acessar suas salas.
