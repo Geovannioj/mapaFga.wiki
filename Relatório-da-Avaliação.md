@@ -38,25 +38,25 @@ Ela não foi bem clara com as tarefas que eram necessárias, na primeira não ho
 
 #### Perguntas do Planejamento da Avaliação
 
-De que maneira os usuários utilizam o sistema? Em que difere do planejado?
+**De que maneira os usuários utilizam o sistema? Em que difere do planejado?**
 Em geral a utilização do sistema é feita de maneira como foi planejada, com somente duas exceções, a primeira é que um dos usuários informou que se o protótipo não fosse no papel, ele tentaria dar um slide na tela para voltar para página anterior, e a segunda é que um dos usuários como já sabia onde se localizava o local onde foi pedido para ele procurar, na tela inicial ele clicou em cima do prédio, ao invés de procurar através da tela de procura.
 
-Como o sistema interativo afeta o modo de as pessoas se comunicarem e relacionarem?
+**Como o sistema interativo afeta o modo de as pessoas se comunicarem e relacionarem?**
 O que o sistema afeta é que não precisa somente perguntar para pessoas os locais, os usuários podem pesquisar e o aplicativo mostra aonde se localiza o local desejado.
 
-O quanto os usuários consideram o apoio computacional adequado para auxiliá-los na realização de suas atividades?
+**O quanto os usuários consideram o apoio computacional adequado para auxiliá-los na realização de suas atividades?**
 Em geral os usuários apresentaram boa aceitação ao protótipo quando foram testa - lo, aparentando ajudar uma atividade diária.
 
-Quais são os pontos fortes e fracos do sistema, na opinião dos usuários?
+**Quais são os pontos fortes e fracos do sistema, na opinião dos usuários?**
 Em geral o que foi apresentado foi muito bom e aceitado sem dificuldades pelos usuários, e talvez a parte de clicar no mapa e abrir a planta do prédio seja bom na visão de alguns dos usuários.
 
-Quais objetivos dos usuários podem ser alcançados através do sistema? E quais não podem?
+**Quais objetivos dos usuários podem ser alcançados através do sistema? E quais não podem?**
 Saber onde se encontra locais pode ser alcançado facilmente, e é esse o que o sistema móvel se propõe a fazer.
 
-Quais necessidades e desejos foram ou não atendidos?
+**Quais necessidades e desejos foram ou não atendidos?**
 A possiblidade de clicar no prédio e abrir a planta dele para saber as salas que lá se encontram
 
-A tecnologia disponível pode oferecer maneiras mais interessantes ou eficientes de os usuários atingirem seus objetivos?
+**A tecnologia disponível pode oferecer maneiras mais interessantes ou eficientes de os usuários atingirem seus objetivos?**
 Sim, saber em qual prédio e a localização desejada de uma sala facilita bastante quando não se sabe nem em qual prédio fica a sala.
 
 
