@@ -51,7 +51,7 @@ A usuária gostaria desde o início uma busca na tela, e perguntou como seria ex
 
 O usuário fez as tarefas sem apresentar dúvidas e sem hesitar, demonstrando que estava com propriedade do aplicativo mesmo sendo a primeira vez que ele viu a interface do protótipo, o que indica que está bem claro.
 
-**Matheus Godinho **
+**Matheus Godinho**
 
 O usuário fez as tarefas sem apresentar dúvidas e sem hesitar, demonstrando que estava com propriedade do aplicativo, o que indica que está bem claro. É um usuário que costuma utilizar iOS, e deu uma dica no final com o que poderia ser feito a navegação do mapa.
 
