@@ -4,7 +4,7 @@
 | 01/04/2018| 0.1 |Criação do documento | Geovanni Oliveira |  
 | 01/04/2018| 0.2 |Preenchimento da avaliação do primeiro protótipo | Geovanni Oliveira |  
 | 01/04/2018| 0.3 |Preenchimento das respostas das perguntas planejadas para a  o primeiro objetivo de avaliação do primeiro protótipo | Geovanni Oliveira |  
-| 01/04/2018| 0.4 |Preenchimento das respostas das perguntas planejadas para a  avaliação do primeiro protótipo para os outros objetivos da avaliações  | Geovanni Oliveira |  
+| 02/04/2018| 0.4 |Preenchimento das respostas das perguntas planejadas para a  avaliação do primeiro protótipo para os outros objetivos da avaliações  | Geovanni Oliveira e Henrique Dutra |  
 
 ### Modelo Conceitual 1
 #### Tarefas
@@ -13,7 +13,7 @@
 * Voltar para página principal
 * Pesquisar onde está localizado o Auditório da faculdade
 
-#### Usuários testadores
+#### Usuários testadores Primeiro Teste
 
 **Paulo Vitor**
 
@@ -36,6 +36,28 @@ O usuário fez a primeira tarefa de forma clara e sem apresentar dúvidas, e vol
 
 
 Ela não foi bem clara com as tarefas que eram necessárias, na primeira não houve apresentação de dúvidas, voltou para a tela principal sem dificuldades e na busca do auditório foi bem eficaz ao clicar na lupa e em seguida no nome do auditório.
+
+#### Usuários testadores Segundo Teste
+
+**Eduardo Ramalho**
+
+O usuário fez as tarefas sem apresentar dúvidas e sem hesitar, demonstrando que estava com propriedade do aplicativo mesmo sendo a primeira vez que ele viu a interface do protótipo, o que indica que está bem claro.
+
+**Elizabeth Martins**
+
+A usuária gostaria desde o início uma busca na tela, e perguntou como seria exatamente a navegação entre os diferentes prédios. Com as dúvidas sanadas, conseguiu realizar as tarefas sem hesitar mais.
+
+**Gabriel Climaco**
+
+O usuário fez as tarefas sem apresentar dúvidas e sem hesitar, demonstrando que estava com propriedade do aplicativo mesmo sendo a primeira vez que ele viu a interface do protótipo, o que indica que está bem claro.
+
+**Matheus Godinho **
+
+O usuário fez as tarefas sem apresentar dúvidas e sem hesitar, demonstrando que estava com propriedade do aplicativo, o que indica que está bem claro. É um usuário que costuma utilizar iOS, e deu uma dica no final com o que poderia ser feito a navegação do mapa.
+
+**Victor Lopes**
+
+O usuário ficou perdido no início, fez duas perguntas acerca da navegação entre salas e do intuito do aplicativo, porém ao longo do uso foi se adaptando e gostou da proposta.
 
 ### Apropriação de tecnologia pelos usuários, incluindo o sistema computacional a ser Avaliado mas não se limitando a ele
 #### Perguntas do Planejamento da Avaliação
