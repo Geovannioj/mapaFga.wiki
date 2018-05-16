@@ -6,7 +6,8 @@
 * [[Guia de Estilo]]
 * [[Metas de Usabilidade]]
 * [[Padrões de Design da Tela]]
-* [[Storyboard]]
+* [[Protótipos dos Padrões de Design de Tela]]
+
 
 ----
 **Etapas**
@@ -24,5 +25,6 @@
   * [[Relatório da Avaliação]]
 * **Etapa 3** (16/05)
   * [[Padrões de Design da Tela]]
+  * [[Protótipos dos Padrões de Design de Tela]]
 * **Etapa 4** (30/05)
 * **Etapa 5** (27/06)
