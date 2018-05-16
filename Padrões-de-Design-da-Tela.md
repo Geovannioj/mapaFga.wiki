@@ -6,6 +6,7 @@
 | 11/05/2018| 0.1 |Criação do documento | Eduardo Vital |  
 | 11/05/2018| 0.2 |Consertar links | Eduardo Vital |  
 | 12/05/2018| 0.3 |Adicionar referência ao HIGS | Eduardo Vital | 
+| 12/05/2018| 0.3 |Adicionar imagem para Navegação Vertical | Eduardo Vital | 
 
 ## Mensagens
 
@@ -26,6 +27,8 @@ Os elementos de navegação dentro de uma mesma seção do aplicativo devem ser 
 ![](https://i.imgur.com/4Upplyf.png)
 
 Obs: deve-se utilizar **Segmentation Controls** na vertical quando a navegação representada for vertical.
+
+![](https://imgur.com/1Rd8cZX.jpg)
 
 ## Demais padrões
 
