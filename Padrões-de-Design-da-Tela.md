@@ -4,12 +4,13 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
 | 11/05/2018| 0.1 |Criação do documento | Eduardo Vital |  
+| 11/05/2018| 0.2 |Consertar links | Eduardo Vital |  
 
 ## Mensagens
 
 As mensagens de alertas devem ser sempre exibidas na tela como elemento da tela, porém deve-se utilizar uma cor que destaque o alerta em relação ao sistema.
 
-![](https://imgur.com/a/eWo9jSF)
+![](https://i.imgur.com/aUOnkoK.jpg)
 
 Alertas devem ser mostrados nas seguintes situações:
 - sempre que operações inseguras forem efetuadas
@@ -21,7 +22,7 @@ Alertas devem ser mostrados nas seguintes situações:
 
 Os elementos de navegação dentro de uma mesma seção do aplicativo devem ser acessados através de **Segmentation Controls**:
 
-![](https://imgur.com/4Upplyf)
+![](https://i.imgur.com/4Upplyf.png)
 
 Obs: deve-se utilizar **Segmentation Controls** na vertical quando a navegação representada for vertical.
 
