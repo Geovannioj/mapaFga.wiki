@@ -26,5 +26,7 @@
 * **Etapa 3** (16/05)
   * [[Padrões de Design da Tela]]
   * [[Protótipos dos Padrões de Design de Tela]]
+  * [[Avaliação Iterativa dos Protótipos de Tela]]
+
 * **Etapa 4** (30/05)
 * **Etapa 5** (27/06)
