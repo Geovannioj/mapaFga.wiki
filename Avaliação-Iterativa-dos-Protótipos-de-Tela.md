@@ -79,7 +79,7 @@ Durante todos os testes realizados, foi buscado intervir o menor possível nas d
 
 Observação geral: O usuário fez as tarefas sem apresentar dúvidas e sem hesitar, demonstrando que estava com propriedade do aplicativo, o que indica que está bem claro. Todas as tarefas foram executadas.
 
-### Feedback dado
+#### Feedback dado
 
 1. Estava pequeno as salas
 2. Questionou o motivo de favoritar a sala 
@@ -90,18 +90,18 @@ Observação geral: O usuário fez as tarefas sem apresentar dúvidas e sem hesi
 
 Observação geral: O usuário fez as tarefas sem apresentar dúvidas e sem hesitar, demonstrando que estava com propriedade do aplicativo, o que indica que está bem claro. Todas as tarefas foram executadas
 
-### Feedback dado
+#### Feedback dado
 
 1. Estava pequeno as salas
 
 
-##### Resultado teste do Outro
+### Resultado teste do Outro
 
 - Testador: Paula Gurgel
 
 Observação geral: O usuário fez as tarefas sem apresentar dúvidas e sem hesitar, demonstrando que estava com propriedade do aplicativo, o que indica que está bem claro. Quase as tarefas foram executadas
 
-### Feedback dado
+#### Feedback dado
 
 1. Estava pequeno as salas
 2. Não conseguia dar zoom
