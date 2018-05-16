@@ -68,12 +68,12 @@ Testes
 4. Ir até o lugar correto 
 5. Ver as informações da sala
 
-### Resultados
+## Resultados
 
-## Metodologia
+### Metodologia
 Durante todos os testes realizados, foi buscado intervir o menor possível nas dúvidas que iam surgindo. O monitoramento foi feito em rápidas rodadas de 5 em 5 minutos 
 
-## Resultado teste do Veterano
+### Resultado teste do Veterano
 
 - Testador: Matheus Godinho
 
@@ -84,7 +84,7 @@ Observação geral: O usuário fez as tarefas sem apresentar dúvidas e sem hesi
 1. Estava pequeno as salas
 2. Questionou o motivo de favoritar a sala 
 
-## Resultado teste do Calouro
+### Resultado teste do Calouro
 
 - Testador: Gabriel Lopes
 
@@ -95,7 +95,7 @@ Observação geral: O usuário fez as tarefas sem apresentar dúvidas e sem hesi
 1. Estava pequeno as salas
 
 
-## Resultado teste do Outro
+##### Resultado teste do Outro
 
 - Testador: Paula Gurgel
 
@@ -114,8 +114,8 @@ Observação geral: O usuário fez as tarefas sem apresentar dúvidas e sem hesi
 | Entrar no prédio | 7 | 0 | 100%  | 
 | Entrar no andar | 7 | 0 | 100%  | 
 | Ir até local | 7 | 0 | 100%  | 
-| Informações de uma sala | 5 | 0 | 100%  | 
 | Favoritar uma sala | 4 | 1 | 80%  | 
+| Informações de uma sala | 5 | 0 | 100%  | 
 
 ## Notas
 
