@@ -5,6 +5,7 @@
 |---|---|---|---|
 | 11/05/2018| 0.1 |Criação do documento | Eduardo Vital |  
 | 11/05/2018| 0.2 |Consertar links | Eduardo Vital |  
+| 12/05/2018| 0.3 |Adicionar referência ao HIGS | Eduardo Vital | 
 
 ## Mensagens
 
@@ -26,3 +27,6 @@ Os elementos de navegação dentro de uma mesma seção do aplicativo devem ser 
 
 Obs: deve-se utilizar **Segmentation Controls** na vertical quando a navegação representada for vertical.
 
+## Demais padrões
+
+Os demais padrões de design de tela devem seguir o [Humam Interface Guidelines](https://developer.apple.com//ios/human-interface-guidelines)
