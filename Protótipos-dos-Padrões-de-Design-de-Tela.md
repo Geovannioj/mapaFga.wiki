@@ -3,7 +3,7 @@
 ### Histórico da Revisão
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
-| 15/05/2018| 0.1 |Criação do documento | Eduardo Vital |  
+| 15/05/2018| 0.1 |Criação do documento | Eduardo Vital e Geovanni Oliveira  |  
 
 ![](https://imgur.com/tJqvd8R.jpg)
 ![](https://imgur.com/G6A0bWp.jpg)
