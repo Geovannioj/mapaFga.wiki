@@ -21,7 +21,7 @@ Dividimos o teste em 3 tipos de perfis de usuário, cada um com tarefas diferent
 5. Realização do teste e coleta dos resultados
 6. Feedback
 7. Documentação dos resultados
-8. Adradecimento
+8. Agradecimento
 
 ## Vetereno
 
