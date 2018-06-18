@@ -30,5 +30,6 @@
 
 * **Etapa 4** (30/05) 
   * [[Protótipo]]
+  * [[Planejamento]]
   * [[Avaliação]]
 * **Etapa 5** (27/06)
