@@ -32,4 +32,5 @@
   * [[Protótipo]]
   * [[Planejamento]]
   * [[Avaliação]]
+  * [[Vídeos]]
 * **Etapa 5** (27/06)
